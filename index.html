@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XtreamVirat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Orbitron',sans-serif;
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Grid Background */
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:
+    linear-gradient(rgba(255,0,60,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,0,60,.08) 1px, transparent 1px);
+    background-size:40px 40px;
+    z-index:-2;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:radial-gradient(circle at center,
+    rgba(255,0,60,.12),
+    transparent 70%);
+    z-index:-1;
+}
+
+/* Cursor */
+.cursor{
+    width:20px;
+    height:20px;
+    border:2px solid #ff003c;
+    border-radius:50%;
+    position:fixed;
+    pointer-events:none;
+    transform:translate(-50%,-50%);
+    z-index:9999;
+    box-shadow:0 0 20px #ff003c;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background:rgba(0,0,0,.4);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    color:#ff003c;
+    font-weight:800;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff003c;
+}
+
+/* Sections */
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:120px 20px;
+    text-align:center;
+}
+
+/* Hero */
+.hero h1{
+    font-size:6rem;
+    line-height:1;
+}
+
+.hero .red{
+    color:#ff003c;
+    text-shadow:
+    0 0 10px #ff003c,
+    0 0 20px #ff003c,
+    0 0 40px #ff003c;
+}
+
+.hero p{
+    max-width:700px;
+    margin-top:25px;
+    color:#ccc;
+    line-height:1.8;
+}
+
+.buttons{
+    margin-top:35px;
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 30px;
+    border:1px solid #ff003c;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff003c;
+    box-shadow:0 0 20px #ff003c;
+}
+
+/* Cards */
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    justify-content:center;
+}
+
+.card{
+    width:350px;
+    padding:25px;
+    border:1px solid rgba(255,0,60,.3);
+    background:rgba(255,255,255,.03);
+    backdrop-filter:blur(8px);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,0,60,.5);
+}
+
+.card h3{
+    color:#ff003c;
+    margin-bottom:15px;
+}
+
+.card a{
+    color:white;
+    text-decoration:none;
+    word-break:break-word;
+}
+
+h2{
+    font-size:3rem;
+    margin-bottom:50px;
+    color:#ff003c;
+}
+
+.contact-box{
+    line-height:3;
+    font-size:1.2rem;
+}
+
+.fade{
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+.hero h1{
+    font-size:3rem;
+}
+nav{
+    padding:20px;
+}
+nav ul{
+    gap:15px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="cursor"></div>
+
+<nav>
+    <div class="logo">XTREAMVIRAT</div>
+
+    <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#resources">RESOURCES</a></li>
+        <li><a href="#links">LINKS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <h1>
+        XTREAM<br>
+        <span class="red">VIRAT</span>
+    </h1>
+
+    <p>
+        Creator • Editor • Gamer<br><br>
+        Providing free editing resources, creating gaming content,
+        and helping creators level up their videos.
+    </p>
+
+    <div class="buttons">
+        <a href="#resources" class="btn">FREE RESOURCES</a>
+        <a href="https://www.youtube.com/@viratgaming1243" class="btn">YOUTUBE</a>
+    </div>
+</section>
+
+<section id="resources" class="fade">
+    <h2>FREE EDITING RESOURCES</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Resource Pack #1</h3>
+            <a href="https://drive.google.com/drive/folders/1WThOjJi3gUIMaukGYnp38WpHzIJx-cx2" target="_blank">
+                Open Google Drive Folder
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Resource Pack #2</h3>
+            <a href="https://drive.google.com/drive/u/0/folders/1xmn8FA0zC1ND8WcNxreLqDgOCdfPswYP" target="_blank">
+                Open Google Drive Folder
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="links" class="fade">
+    <h2>LINKS</h2>
+
+    <div class="card">
+        <h3>YouTube Channel</h3>
+        <a href="https://www.youtube.com/@viratgaming1243" target="_blank">
+            @viratgaming1243
+        </a>
+    </div>
+</section>
+
+<section id="contact" class="fade">
+    <h2>CONTACT</h2>
+
+    <div class="contact-box">
+        📧 Email: viratgaming71845@gmail.com<br>
+        💬 Discord: virat_gaming1243
+    </div>
+</section>
+
+<script>
+const cursor=document.querySelector(".cursor");
+
+document.addEventListener("mousemove",(e)=>{
+cursor.style.left=e.clientX+"px";
+cursor.style.top=e.clientY+"px";
+});
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".fade").forEach(el=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
